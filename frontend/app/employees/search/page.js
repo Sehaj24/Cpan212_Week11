@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { employeeService } from "@/services/employeeService";
+import { employeeService } from "@/app/services/employeeService";
 
 export default function SearchPage() {
   const [result, setResult] = useState([]);
