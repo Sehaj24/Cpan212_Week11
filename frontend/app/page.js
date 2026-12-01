@@ -6,7 +6,8 @@ import { useRouter } from "next/navigation";
 import EmployeeTable from "./components/EmployeeTable.js";
 import EmployeeForm from "./components/EmployeeForm.js";
 
-import { employeeService } from "@/app/services/employeeService.js";
+import { employeeService } from "@/app/services/employeeService";
+
 
 export default function Home() {
   const router = useRouter();
